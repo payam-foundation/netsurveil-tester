@@ -12,7 +12,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.6 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/klauspost/compress v1.18.7 // indirect
 	golang.org/x/sys v0.48.0 // indirect
 )
